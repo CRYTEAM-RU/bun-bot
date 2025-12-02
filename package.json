@@ -1,0 +1,22 @@
+{
+  "name": "discord-elo-bot",
+  "version": "1.0.0",
+  "description": "Discord bot with lobbies, games, and Elo rating using Bun, TypeScript, Postgres, Redis, and Docker.",
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "start": "bun run src/index.ts",
+    "migrate": "bun run ./scripts/migrate.ts"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "pg": "^8.13.1",
+    "pg-pool": "^3.6.2",
+    "ioredis": "^5.4.1",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}
+
+
